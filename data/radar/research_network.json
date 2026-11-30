@@ -11104,13 +11104,13 @@
     },
     {
       "source": "journal-004-british-journal-of-educational-technology",
-      "target": "topic-07fb192d39a14542",
+      "target": "topic-7808eeeb45dfa074",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-004-british-journal-of-educational-technology",
-      "target": "topic-7808eeeb45dfa074",
+      "target": "topic-07fb192d39a14542",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -14164,13 +14164,13 @@
     },
     {
       "source": "journal-046-asia-pacific-education-researcher",
-      "target": "topic-cf032eb29801f8f7",
+      "target": "topic-c95abd40e0f3ef3a",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-046-asia-pacific-education-researcher",
-      "target": "topic-c95abd40e0f3ef3a",
+      "target": "topic-cf032eb29801f8f7",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -14182,7 +14182,7 @@
     },
     {
       "source": "journal-046-asia-pacific-education-researcher",
-      "target": "topic-7808eeeb45dfa074",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -14201,7 +14201,7 @@
     {
       "source": "journal-046-asia-pacific-education-researcher",
       "target": "method-72bf6e495cc8a5b5",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -44830,9 +44830,63 @@
     },
     {
       "source": "journal-issn-17102146",
+      "target": "topic-70eaebd2507075d0",
+      "weight": 6.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "topic-1521565a67f5de08",
+      "weight": 6.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
       "target": "topic-cfbe9d9b22501f1c",
+      "weight": 6.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "topic-c95abd40e0f3ef3a",
+      "weight": 3.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "topic-7808eeeb45dfa074",
       "weight": 2.0,
       "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "topic-07fb192d39a14542",
+      "weight": 2.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "method-1e46da15281376a4",
+      "weight": 5.0,
+      "relation": "method_or_theme"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "method-72bf6e495cc8a5b5",
+      "weight": 2.0,
+      "relation": "method_or_theme"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "method-f77fb5fc13e89e5d",
+      "weight": 2.0,
+      "relation": "method_or_theme"
+    },
+    {
+      "source": "journal-issn-17102146",
+      "target": "method-aff0766a5290e117",
+      "weight": 2.0,
+      "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-25381032",
@@ -47692,15 +47746,21 @@
     },
     {
       "source": "journal-issn-08832323",
+      "target": "topic-1521565a67f5de08",
+      "weight": 3.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-08832323",
       "target": "topic-4100620aa84ca641",
       "weight": 2.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-08832323",
-      "target": "topic-1521565a67f5de08",
+      "target": "method-aff0766a5290e117",
       "weight": 2.0,
-      "relation": "text_topic"
+      "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-07485786",
@@ -54448,26 +54508,26 @@
     },
     {
       "source": "journal-issn-0142159X",
-      "target": "topic-07fb192d39a14542",
-      "weight": 6.0,
-      "relation": "text_topic"
-    },
-    {
-      "source": "journal-issn-0142159X",
       "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-0142159X",
+      "target": "topic-07fb192d39a14542",
+      "weight": 6.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-0142159X",
       "target": "topic-174dec98266f9613",
-      "weight": 5.0,
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-0142159X",
       "target": "topic-c95abd40e0f3ef3a",
-      "weight": 2.0,
+      "weight": 3.0,
       "relation": "text_topic"
     },
     {
@@ -54480,6 +54540,12 @@
       "source": "journal-issn-0142159X",
       "target": "method-aff0766a5290e117",
       "weight": 5.0,
+      "relation": "method_or_theme"
+    },
+    {
+      "source": "journal-issn-0142159X",
+      "target": "method-72bf6e495cc8a5b5",
+      "weight": 2.0,
       "relation": "method_or_theme"
     },
     {
@@ -55247,7 +55313,7 @@
     {
       "source": "journal-issn-00288276",
       "target": "method-f77fb5fc13e89e5d",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -55612,13 +55678,13 @@
     },
     {
       "source": "journal-issn-15044556",
-      "target": "topic-cfbe9d9b22501f1c",
+      "target": "topic-9a87175207a509e4",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-15044556",
-      "target": "topic-9a87175207a509e4",
+      "target": "topic-cfbe9d9b22501f1c",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -55637,6 +55703,12 @@
     {
       "source": "journal-issn-15044556",
       "target": "method-8d9b7097add05fee",
+      "weight": 2.0,
+      "relation": "method_or_theme"
+    },
+    {
+      "source": "journal-issn-15044556",
+      "target": "method-72bf6e495cc8a5b5",
       "weight": 2.0,
       "relation": "method_or_theme"
     },
@@ -56698,13 +56770,13 @@
     },
     {
       "source": "journal-issn-11362464",
-      "target": "method-8d9b7097add05fee",
-      "weight": 3.0,
+      "target": "method-72bf6e495cc8a5b5",
+      "weight": 4.0,
       "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-11362464",
-      "target": "method-72bf6e495cc8a5b5",
+      "target": "method-8d9b7097add05fee",
       "weight": 3.0,
       "relation": "method_or_theme"
     },
@@ -56963,7 +57035,7 @@
     {
       "source": "journal-issn-02643944",
       "target": "topic-174dec98266f9613",
-      "weight": 2.0,
+      "weight": 3.0,
       "relation": "text_topic"
     },
     {
@@ -57863,6 +57935,12 @@
     {
       "source": "journal-issn-11338482",
       "target": "topic-70eaebd2507075d0",
+      "weight": 2.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-11338482",
+      "target": "topic-7808eeeb45dfa074",
       "weight": 2.0,
       "relation": "text_topic"
     },
@@ -65356,13 +65434,13 @@
     },
     {
       "source": "journal-issn-24249270",
-      "target": "topic-1521565a67f5de08",
+      "target": "topic-c95abd40e0f3ef3a",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-24249270",
-      "target": "topic-cfbe9d9b22501f1c",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -65381,7 +65459,7 @@
     {
       "source": "journal-issn-24249270",
       "target": "method-72bf6e495cc8a5b5",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -66172,26 +66250,26 @@
     },
     {
       "source": "journal-issn-23408170",
-      "target": "topic-07fb192d39a14542",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-23408170",
       "target": "topic-7808eeeb45dfa074",
-      "weight": 5.0,
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-23408170",
-      "target": "topic-1521565a67f5de08",
-      "weight": 5.0,
+      "target": "topic-07fb192d39a14542",
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-23408170",
       "target": "topic-9a87175207a509e4",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "text_topic"
     },
     {
