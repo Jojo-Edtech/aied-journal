@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-01T10:17:53+00:00",
+  "generated_at": "2026-12-02T17:07:48+00:00",
   "journal_count": 861,
   "q1_count": 135,
   "jcr_journal_count": 260,
   "unknown_quartile_count": 601,
   "journals_with_source_urls": 628,
   "source_pages": {
-    "total": 36384,
-    "ok": 29839,
-    "failed": 6523,
+    "total": 36920,
+    "ok": 30302,
+    "failed": 6596,
     "content_too_short": 22
   },
   "articles": {
-    "total": 52364,
-    "ok": 52364,
+    "total": 52763,
+    "ok": 52763,
     "failed": 0,
     "content_too_short": 0
   },
@@ -28,10 +28,10 @@
     "total": 861
   },
   "editor_profile_coverage": {
-    "profiles": 2059,
+    "profiles": 2063,
     "with_affiliation": 1582,
     "with_country_or_region": 1454,
-    "pending_verification": 477
+    "pending_verification": 481
   },
   "preference_coverage": {
     "journals_with_any_articles": 801,
@@ -47,7 +47,7 @@
     },
     "total": 861
   },
-  "rag_documents": 55846,
+  "rag_documents": 56245,
   "missing_fields": {
     "jif_2025": {
       "missing": 601,
@@ -251,7 +251,7 @@
     "identity_exclusions": {
       "journal-202-educational-studies": "identity_ambiguity"
     },
-    "data_version": "2026-12-01T10:17:53+00:00",
+    "data_version": "2026-12-02T17:07:48+00:00",
     "index_evidence_sha256": "f7c2fc927294a99a50f61924560c33011fa6868bd42f65bf8defc2f313f10f8e",
     "source_snapshot_count": 268,
     "source_snapshot_sha256": "97c0fdd562a1299475dd0100186c2808379d66bbd780b48244ba7a300b542188"
@@ -259,17 +259,17 @@
   "refresh_policy": {
     "article_metadata": "rotating_batch",
     "article_batch_size": 500,
-    "article_batch_offset": 143,
-    "article_next_offset": 643,
-    "article_updated": 379,
-    "article_failed": 121,
+    "article_batch_offset": 643,
+    "article_next_offset": 282,
+    "article_updated": 463,
+    "article_failed": 37,
     "article_budget_deferred": 0,
-    "article_retained_journals": 422,
+    "article_retained_journals": 338,
     "official_page_crawl": "rotating_batch",
     "official_page_batch_size": 80,
-    "official_page_batch_offset": 34,
-    "official_next_offset": 114,
-    "crossref_from_pub_date": "2021-12-01",
+    "official_page_batch_offset": 114,
+    "official_next_offset": 194,
+    "crossref_from_pub_date": "2021-12-03",
     "max_crossref_articles": 40,
     "max_official_articles": 0,
     "workers": 4,
