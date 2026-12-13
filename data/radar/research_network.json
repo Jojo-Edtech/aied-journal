@@ -21118,6 +21118,12 @@
     },
     {
       "source": "journal-143-journal-of-agricultural-education-extension",
+      "target": "topic-07fb192d39a14542",
+      "weight": 5.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-143-journal-of-agricultural-education-extension",
       "target": "topic-cfbe9d9b22501f1c",
       "weight": 5.0,
       "relation": "text_topic"
@@ -21132,12 +21138,6 @@
       "source": "journal-143-journal-of-agricultural-education-extension",
       "target": "topic-70eaebd2507075d0",
       "weight": 5.0,
-      "relation": "text_topic"
-    },
-    {
-      "source": "journal-143-journal-of-agricultural-education-extension",
-      "target": "topic-07fb192d39a14542",
-      "weight": 4.0,
       "relation": "text_topic"
     },
     {
@@ -23284,13 +23284,13 @@
     },
     {
       "source": "journal-173-economics-of-education-review",
-      "target": "topic-c95abd40e0f3ef3a",
+      "target": "topic-cfbe9d9b22501f1c",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-173-economics-of-education-review",
-      "target": "topic-cfbe9d9b22501f1c",
+      "target": "topic-c95abd40e0f3ef3a",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -23782,13 +23782,13 @@
     },
     {
       "source": "journal-180-current-issues-in-language-planning",
-      "target": "topic-cf032eb29801f8f7",
+      "target": "topic-70eaebd2507075d0",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-180-current-issues-in-language-planning",
-      "target": "topic-70eaebd2507075d0",
+      "target": "topic-cf032eb29801f8f7",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -24442,13 +24442,13 @@
     },
     {
       "source": "journal-189-educational-philosophy-and-theory",
-      "target": "topic-1521565a67f5de08",
+      "target": "topic-70eaebd2507075d0",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-189-educational-philosophy-and-theory",
-      "target": "topic-70eaebd2507075d0",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -25912,13 +25912,13 @@
     },
     {
       "source": "journal-212-journal-of-experimental-education",
-      "target": "topic-70eaebd2507075d0",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-212-journal-of-experimental-education",
-      "target": "topic-1521565a67f5de08",
+      "target": "topic-70eaebd2507075d0",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -27437,7 +27437,7 @@
     {
       "source": "journal-234-australasian-journal-of-early-childhood",
       "target": "topic-70eaebd2507075d0",
-      "weight": 5.0,
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
@@ -32201,13 +32201,13 @@
     {
       "source": "journal-issn-2085191X",
       "target": "topic-70eaebd2507075d0",
-      "weight": 4.0,
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-2085191X",
       "target": "topic-174dec98266f9613",
-      "weight": 3.0,
+      "weight": 4.0,
       "relation": "text_topic"
     },
     {
@@ -32237,7 +32237,7 @@
     {
       "source": "journal-issn-2085191X",
       "target": "method-1e46da15281376a4",
-      "weight": 3.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -34732,7 +34732,7 @@
     },
     {
       "source": "journal-issn-23107103",
-      "target": "topic-7808eeeb45dfa074",
+      "target": "topic-c95abd40e0f3ef3a",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -35302,14 +35302,14 @@
     },
     {
       "source": "journal-issn-16771303",
-      "target": "topic-cfbe9d9b22501f1c",
+      "target": "topic-70eaebd2507075d0",
       "weight": 5.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-16771303",
-      "target": "topic-70eaebd2507075d0",
-      "weight": 4.0,
+      "target": "topic-cfbe9d9b22501f1c",
+      "weight": 5.0,
       "relation": "text_topic"
     },
     {
@@ -37841,7 +37841,7 @@
     {
       "source": "journal-issn-16962095",
       "target": "method-72bf6e495cc8a5b5",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -37948,13 +37948,19 @@
     },
     {
       "source": "journal-issn-25608371",
+      "target": "topic-174dec98266f9613",
+      "weight": 6.0,
+      "relation": "text_topic"
+    },
+    {
+      "source": "journal-issn-25608371",
       "target": "topic-cfbe9d9b22501f1c",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-25608371",
-      "target": "topic-174dec98266f9613",
+      "target": "topic-07fb192d39a14542",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -37966,25 +37972,19 @@
     },
     {
       "source": "journal-issn-25608371",
-      "target": "topic-07fb192d39a14542",
-      "weight": 5.0,
-      "relation": "text_topic"
-    },
-    {
-      "source": "journal-issn-25608371",
       "target": "method-1e46da15281376a4",
       "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-25608371",
-      "target": "method-72bf6e495cc8a5b5",
-      "weight": 3.0,
+      "target": "method-f77fb5fc13e89e5d",
+      "weight": 4.0,
       "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-25608371",
-      "target": "method-f77fb5fc13e89e5d",
+      "target": "method-72bf6e495cc8a5b5",
       "weight": 3.0,
       "relation": "method_or_theme"
     },
@@ -39460,14 +39460,14 @@
     },
     {
       "source": "journal-issn-28359402",
-      "target": "method-aff0766a5290e117",
+      "target": "method-72bf6e495cc8a5b5",
       "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
       "source": "journal-issn-28359402",
-      "target": "method-72bf6e495cc8a5b5",
-      "weight": 4.0,
+      "target": "method-aff0766a5290e117",
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -42185,7 +42185,7 @@
     {
       "source": "journal-issn-02673843",
       "target": "method-72bf6e495cc8a5b5",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -42803,7 +42803,7 @@
     {
       "source": "journal-issn-1034912X",
       "target": "topic-1521565a67f5de08",
-      "weight": 5.0,
+      "weight": 6.0,
       "relation": "text_topic"
     },
     {
@@ -42827,7 +42827,7 @@
     {
       "source": "journal-issn-1034912X",
       "target": "method-aff0766a5290e117",
-      "weight": 4.0,
+      "weight": 5.0,
       "relation": "method_or_theme"
     },
     {
@@ -44932,13 +44932,13 @@
     },
     {
       "source": "journal-issn-17102146",
-      "target": "topic-70eaebd2507075d0",
+      "target": "topic-1521565a67f5de08",
       "weight": 6.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-17102146",
-      "target": "topic-1521565a67f5de08",
+      "target": "topic-70eaebd2507075d0",
       "weight": 6.0,
       "relation": "text_topic"
     },
@@ -44950,14 +44950,14 @@
     },
     {
       "source": "journal-issn-17102146",
-      "target": "topic-c95abd40e0f3ef3a",
-      "weight": 3.0,
+      "target": "topic-7808eeeb45dfa074",
+      "weight": 4.0,
       "relation": "text_topic"
     },
     {
       "source": "journal-issn-17102146",
-      "target": "topic-7808eeeb45dfa074",
-      "weight": 2.0,
+      "target": "topic-c95abd40e0f3ef3a",
+      "weight": 3.0,
       "relation": "text_topic"
     },
     {
@@ -47285,7 +47285,7 @@
     {
       "source": "journal-issn-10901027",
       "target": "topic-cfbe9d9b22501f1c",
-      "weight": 3.0,
+      "weight": 4.0,
       "relation": "text_topic"
     },
     {

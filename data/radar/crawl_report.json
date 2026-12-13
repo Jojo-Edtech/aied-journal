@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T11:36:36+00:00",
+  "generated_at": "2026-12-13T09:21:51+00:00",
   "journal_count": 861,
   "q1_count": 135,
   "jcr_journal_count": 260,
   "unknown_quartile_count": 601,
   "journals_with_source_urls": 628,
   "source_pages": {
-    "total": 42357,
-    "ok": 34140,
-    "failed": 8202,
+    "total": 42914,
+    "ok": 34535,
+    "failed": 8364,
     "content_too_short": 15
   },
   "articles": {
-    "total": 54511,
-    "ok": 54511,
+    "total": 54676,
+    "ok": 54676,
     "failed": 0,
     "content_too_short": 0
   },
@@ -47,7 +47,7 @@
     },
     "total": 861
   },
-  "rag_documents": 58004,
+  "rag_documents": 58169,
   "missing_fields": {
     "jif_2025": {
       "missing": 601,
@@ -251,7 +251,7 @@
     "identity_exclusions": {
       "journal-202-educational-studies": "identity_ambiguity"
     },
-    "data_version": "2026-12-12T11:36:36+00:00",
+    "data_version": "2026-12-13T09:21:51+00:00",
     "index_evidence_sha256": "f7c2fc927294a99a50f61924560c33011fa6868bd42f65bf8defc2f313f10f8e",
     "source_snapshot_count": 268,
     "source_snapshot_sha256": "97c0fdd562a1299475dd0100186c2808379d66bbd780b48244ba7a300b542188"
@@ -259,17 +259,17 @@
   "refresh_policy": {
     "article_metadata": "rotating_batch",
     "article_batch_size": 500,
-    "article_batch_offset": 477,
-    "article_next_offset": 116,
-    "article_updated": 431,
-    "article_failed": 69,
+    "article_batch_offset": 116,
+    "article_next_offset": 616,
+    "article_updated": 395,
+    "article_failed": 105,
     "article_budget_deferred": 0,
-    "article_retained_journals": 370,
+    "article_retained_journals": 406,
     "official_page_crawl": "rotating_batch",
     "official_page_batch_size": 80,
-    "official_page_batch_offset": 53,
-    "official_next_offset": 133,
-    "crossref_from_pub_date": "2021-12-12",
+    "official_page_batch_offset": 133,
+    "official_next_offset": 213,
+    "crossref_from_pub_date": "2021-12-13",
     "max_crossref_articles": 40,
     "max_official_articles": 0,
     "workers": 4,
