@@ -591,11 +591,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:42:38+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 102
     },
     "topic_hits": {
       "Educational technology": 15,
@@ -1216,7 +1217,7 @@
     "article_api_error": "HTTP 429",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-12T11:39:17+00:00",
       "retained_article_count": 93
     },
@@ -1293,12 +1294,12 @@
       "note": ""
     },
     "article_preferences": {
-      "article_sample_count": 122,
+      "article_sample_count": 124,
       "topic_counts": {
-        "Generative AI": 19,
+        "Generative AI": 20,
+        "Assessment": 15,
         "Motivation and wellbeing": 15,
         "STEM education": 14,
-        "Assessment": 13,
         "Language learning": 13,
         "Curriculum and pedagogy": 7,
         "Educational technology": 7,
@@ -1317,9 +1318,9 @@
         {
           "year": "2027",
           "topics": {
-            "Generative AI": 9,
+            "Generative AI": 10,
             "STEM education": 8,
-            "Assessment": 6,
+            "Assessment": 8,
             "Motivation and wellbeing": 5,
             "Language learning": 5
           }
@@ -1339,14 +1340,17 @@
         "year": "2027",
         "volume": "260",
         "issue": "",
-        "article_count": 2,
+        "article_count": 4,
         "top_topics": {
-          "Generative AI": 1,
+          "Generative AI": 2,
+          "Assessment": 2,
           "STEM education": 1
         },
         "sample_titles": [
           "Large language models approach human expert performance in coding self-regulated learning strategies",
-          "Preservice elementary teachers’ AI teaching efficacy following a computational thinking module incorporating AI education"
+          "Preservice elementary teachers’ AI teaching efficacy following a computational thinking module incorporating AI education",
+          "Shifting from learning product-oriented to process-oriented assessment: A pipeline from multidimensional evidence to interpretable feedback using explainable and generative AI",
+          "The Intelligent SQD-model: Strategies for the development of teachers’ AI competencies"
         ]
       }
     },
@@ -1420,8 +1424,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:38+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:48+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -1430,10 +1434,10 @@
       "Teacher education": 3,
       "Curriculum and pedagogy": 7,
       "Motivation and wellbeing": 15,
-      "Assessment": 13,
+      "Assessment": 15,
       "Higher education": 4,
       "Equity and policy": 3,
-      "Generative AI": 19,
+      "Generative AI": 20,
       "Educational technology": 7,
       "Learning analytics": 1,
       "AI literacy": 1
@@ -1443,7 +1447,7 @@
       "Review": 5,
       "Computer-supported collaboration": 1
     },
-    "article_count_crawled": 122,
+    "article_count_crawled": 124,
     "source_pages_crawled": 2
   },
   {
@@ -1651,12 +1655,11 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-14T09:50:28+00:00",
-      "retained_article_count": 95
+      "status": "updated",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:46+00:00",
+      "retained_article_count": 0
     },
     "topic_hits": {
       "Educational technology": 13,
@@ -2243,11 +2246,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:42:42+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 101
     },
     "topic_hits": {
       "STEM education": 86,
@@ -2467,8 +2471,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:41+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:48+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -2726,8 +2730,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:43+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:51+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -2936,11 +2940,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:42:48+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 45
     },
     "topic_hits": {
       "STEM education": 40,
@@ -3144,8 +3149,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:44+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:55+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -3364,11 +3369,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:42:48+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 88
     },
     "topic_hits": {
       "Language learning": 46,
@@ -3576,7 +3582,7 @@
     "article_api_error": "HTTP 429",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-14T09:50:32+00:00",
       "retained_article_count": 100
     },
@@ -3651,26 +3657,26 @@
       "note": ""
     },
     "article_preferences": {
-      "article_sample_count": 97,
+      "article_sample_count": 98,
       "topic_counts": {
-        "Generative AI": 54,
-        "Higher education": 49,
+        "Generative AI": 55,
+        "Higher education": 51,
         "STEM education": 49,
         "Motivation and wellbeing": 45,
-        "Assessment": 42,
+        "Assessment": 43,
         "Curriculum and pedagogy": 41,
-        "Language learning": 17,
+        "Language learning": 18,
         "Equity and policy": 10,
-        "Educational technology": 8,
+        "Educational technology": 9,
         "AI literacy": 6,
         "Learning analytics": 5,
         "Teacher education": 3
       },
       "method_counts": {
-        "Experiment": 93,
+        "Experiment": 95,
         "Mixed methods": 29,
         "Review": 20,
-        "Chatbot": 8,
+        "Chatbot": 9,
         "RAG": 7,
         "Computer-supported collaboration": 2,
         "Learning analytics": 1
@@ -3679,8 +3685,8 @@
         {
           "year": "2026",
           "topics": {
-            "Generative AI": 51,
-            "Higher education": 48,
+            "Generative AI": 52,
+            "Higher education": 50,
             "STEM education": 46,
             "Motivation and wellbeing": 43,
             "Curriculum and pedagogy": 39
@@ -3701,22 +3707,22 @@
         "year": "2026",
         "volume": "",
         "issue": "",
-        "article_count": 33,
+        "article_count": 34,
         "top_topics": {
-          "Generative AI": 26,
+          "Generative AI": 27,
+          "Higher education": 21,
           "Motivation and wellbeing": 21,
           "STEM education": 20,
-          "Higher education": 19,
-          "Assessment": 18,
+          "Assessment": 19,
           "Curriculum and pedagogy": 15
         },
         "sample_titles": [
           "Strategic Regulation and Learning-Opportunity Substitution in University Students’ GenAI Use: Why Frequency is Not Enough",
           "Bridging the Existence-Impact Divide: Towards an Integrative Framework for AI Risk Perception in Higher Education",
           "Bridging and Reconstructing: Designing a Programming AI Agent to Optimize Learners’ Experience and Develop Programming Self-Concept",
+          "Beyond the Single Chatbot: Designing a Multi-Agent AI Learning Environment for Adaptive English-Language Scaffolding, Formative Assessment, and Self-Regulated Learning",
           "Unraveling the Effects of Block-Based Visual Programming on Students’ Computational Thinking",
-          "Design and Evaluation of an Immersive VR Space Based on Pedagogical Agent for Theory of Mind Training in Autistic Children: Insights from Brain Activity and Participatory Study",
-          "Comparing AI-Assisted 2D and 3D Block-Based Games for Computational Thinking Development in Introductory Programming"
+          "Design and Evaluation of an Immersive VR Space Based on Pedagogical Agent for Theory of Mind Training in Autistic Children: Insights from Brain Activity and Participatory Study"
         ]
       }
     },
@@ -3791,34 +3797,34 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:48+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:08:57+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
       "STEM education": 49,
-      "Assessment": 42,
+      "Assessment": 43,
       "Curriculum and pedagogy": 41,
-      "Higher education": 49,
+      "Higher education": 51,
       "Motivation and wellbeing": 45,
-      "Generative AI": 54,
+      "Generative AI": 55,
       "Teacher education": 3,
-      "Language learning": 17,
+      "Language learning": 18,
       "AI literacy": 6,
       "Equity and policy": 10,
-      "Educational technology": 8,
+      "Educational technology": 9,
       "Learning analytics": 5
     },
     "method_hits": {
-      "Experiment": 93,
+      "Experiment": 95,
       "Review": 20,
       "Mixed methods": 29,
       "RAG": 7,
-      "Chatbot": 8,
+      "Chatbot": 9,
       "Learning analytics": 1,
       "Computer-supported collaboration": 2
     },
-    "article_count_crawled": 97,
+    "article_count_crawled": 98,
     "source_pages_crawled": 2
   },
   {
@@ -3865,7 +3871,7 @@
       "note": ""
     },
     "article_preferences": {
-      "article_sample_count": 142,
+      "article_sample_count": 143,
       "topic_counts": {
         "Language learning": 34,
         "Generative AI": 17,
@@ -3912,7 +3918,7 @@
         "year": "2027",
         "volume": "145",
         "issue": "",
-        "article_count": 13,
+        "article_count": 14,
         "top_topics": {
           "Language learning": 4,
           "Motivation and wellbeing": 3,
@@ -4016,8 +4022,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:52+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:01+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -4040,7 +4046,7 @@
       "RAG": 2,
       "Experiment": 4
     },
-    "article_count_crawled": 142,
+    "article_count_crawled": 143,
     "source_pages_crawled": 2
   },
   {
@@ -4241,8 +4247,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:51+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:03+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -4475,11 +4481,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 404",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:42:52+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 127
     },
     "topic_hits": {
       "Equity and policy": 2,
@@ -4722,7 +4729,7 @@
     "article_api_error": "HTTP 429",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-14T09:50:37+00:00",
       "retained_article_count": 88
     },
@@ -4943,10 +4950,10 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
+    "article_api_error": "HTTP 404",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-14T09:50:38+00:00",
       "retained_article_count": 103
     },
@@ -5145,8 +5152,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:56+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:06+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -5351,8 +5358,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:56+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:11+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -5876,8 +5883,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:55+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:12+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -6104,7 +6111,7 @@
     "article_api_error": "HTTP 429",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": null,
       "retained_article_count": 0
     },
@@ -6305,8 +6312,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:59+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:11+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -6904,8 +6911,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:42:59+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:15+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -6978,13 +6985,13 @@
       "note": ""
     },
     "article_preferences": {
-      "article_sample_count": 150,
+      "article_sample_count": 151,
       "topic_counts": {
         "Generative AI": 54,
         "Higher education": 36,
         "Motivation and wellbeing": 34,
         "STEM education": 23,
-        "Assessment": 19,
+        "Assessment": 20,
         "AI literacy": 12,
         "Curriculum and pedagogy": 11,
         "Language learning": 8,
@@ -7010,7 +7017,7 @@
             "Higher education": 36,
             "Motivation and wellbeing": 34,
             "STEM education": 23,
-            "Assessment": 19
+            "Assessment": 20
           }
         }
       ],
@@ -7018,13 +7025,13 @@
         "year": "2026",
         "volume": "",
         "issue": "",
-        "article_count": 146,
+        "article_count": 147,
         "top_topics": {
           "Generative AI": 54,
           "Higher education": 35,
           "Motivation and wellbeing": 34,
           "STEM education": 23,
-          "Assessment": 19,
+          "Assessment": 20,
           "AI literacy": 12
         },
         "sample_titles": [
@@ -7108,14 +7115,14 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:02+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:14+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
       "Generative AI": 54,
       "STEM education": 23,
-      "Assessment": 19,
+      "Assessment": 20,
       "Equity and policy": 5,
       "Curriculum and pedagogy": 11,
       "Language learning": 8,
@@ -7135,7 +7142,7 @@
       "RAG": 1,
       "Learning analytics": 2
     },
-    "article_count_crawled": 150,
+    "article_count_crawled": 151,
     "source_pages_crawled": 2
   },
   {
@@ -7398,8 +7405,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:05+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:18+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -7626,7 +7633,7 @@
     "article_api_error": "HTTP 429",
     "article_refresh": {
       "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-14T09:50:49+00:00",
       "retained_article_count": 124
     },
@@ -7842,8 +7849,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:03+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:18+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -7912,12 +7919,12 @@
       "note": ""
     },
     "article_preferences": {
-      "article_sample_count": 130,
+      "article_sample_count": 131,
       "topic_counts": {
         "Higher education": 59,
         "Generative AI": 57,
         "Motivation and wellbeing": 51,
-        "STEM education": 49,
+        "STEM education": 51,
         "Curriculum and pedagogy": 41,
         "Assessment": 41,
         "Language learning": 29,
@@ -7943,7 +7950,7 @@
             "Higher education": 59,
             "Generative AI": 57,
             "Motivation and wellbeing": 51,
-            "STEM education": 49,
+            "STEM education": 51,
             "Curriculum and pedagogy": 41
           }
         }
@@ -7952,9 +7959,9 @@
         "year": "2026",
         "volume": "43",
         "issue": "1",
-        "article_count": 16,
+        "article_count": 17,
         "top_topics": {
-          "STEM education": 7,
+          "STEM education": 9,
           "Generative AI": 5,
           "Motivation and wellbeing": 5,
           "Higher education": 5,
@@ -8042,13 +8049,13 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:06+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:20+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
       "Higher education": 59,
-      "STEM education": 49,
+      "STEM education": 51,
       "Motivation and wellbeing": 51,
       "Curriculum and pedagogy": 41,
       "Generative AI": 57,
@@ -8069,7 +8076,7 @@
       "Computer-supported collaboration": 9,
       "Chatbot": 2
     },
-    "article_count_crawled": 130,
+    "article_count_crawled": 131,
     "source_pages_crawled": 1
   },
   {
@@ -8461,8 +8468,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:07+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:24+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -8862,7 +8869,7 @@
       "note": "自动从公开编辑页面结构化条目抽取，投稿前请回官网核验。"
     },
     "article_preferences": {
-      "article_sample_count": 97,
+      "article_sample_count": 98,
       "topic_counts": {
         "STEM education": 43,
         "Curriculum and pedagogy": 19,
@@ -8910,7 +8917,7 @@
         "year": "2026",
         "volume": "",
         "issue": "",
-        "article_count": 49,
+        "article_count": 50,
         "top_topics": {
           "STEM education": 18,
           "Curriculum and pedagogy": 14,
@@ -8921,11 +8928,11 @@
         },
         "sample_titles": [
           "From Motivation to AI Ethical Literacy in Elementary Science Education: A Moderated Mediation Analysis of Critical Thinking and Cognitive Load",
+          "Making the Tacit Visible: How Educators’ Knowledge and Beliefs Shape Enacted Practice in Technology-Mediated Teaching of Electric Circuits",
           "Student-Initiated Questioning in LLM-based Physics Tutoring: Metacognitive Regulation and Dialogic Uptake",
           "Internationalisation at Home: Evaluating Pedagogical Outcomes in a Cross-Continental COIL Experience",
           "Coping with Change: Evaluating Teachers’ Concerns Regarding Post-Pandemic Technology Adoption",
-          "What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context",
-          "A Systematic Review of Digital Games in Science Education (2013–2023): Overall Trends, Research Design, Pedagogies and Strategies, and Learning Outcomes"
+          "What Makes Learning with GenAI Effective? Text Support and Deeper Engagement are Associated with Higher Performance in an Ecology Context"
         ]
       }
     },
@@ -9021,12 +9028,11 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-14T09:50:58+00:00",
-      "retained_article_count": 97
+      "status": "updated",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:23+00:00",
+      "retained_article_count": 0
     },
     "topic_hits": {
       "STEM education": 49,
@@ -9049,7 +9055,7 @@
       "Computer-supported collaboration": 1,
       "Chatbot": 2
     },
-    "article_count_crawled": 97,
+    "article_count_crawled": 98,
     "source_pages_crawled": 2
   },
   {
@@ -9238,8 +9244,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:09+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:27+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -9443,11 +9449,12 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
+    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
+      "status": "failed",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
       "last_success_at": "2026-12-16T09:43:11+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 95
     },
     "topic_hits": {
       "Equity and policy": 64,
@@ -9651,8 +9658,8 @@
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
       "status": "updated",
-      "last_attempt_at": "2026-12-16T09:40:06+00:00",
-      "last_success_at": "2026-12-16T09:43:09+00:00",
+      "last_attempt_at": "2026-12-17T01:59:00+00:00",
+      "last_success_at": "2026-12-17T02:09:39+00:00",
       "retained_article_count": 0
     },
     "topic_hits": {
@@ -9875,9 +9882,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:03+00:00",
       "retained_article_count": 107
@@ -10094,9 +10100,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:01+00:00",
       "retained_article_count": 166
@@ -10311,10 +10316,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:12+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 111
     },
     "topic_hits": {
       "Language learning": 78,
@@ -10526,10 +10531,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:13+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 92
     },
     "topic_hits": {
       "Equity and policy": 68,
@@ -10735,10 +10740,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:15+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 120
     },
     "topic_hits": {
       "Higher education": 61,
@@ -10952,10 +10957,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:16+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "STEM education": 66,
@@ -11162,9 +11167,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-12T11:39:25+00:00",
       "retained_article_count": 133
@@ -11391,10 +11395,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:17+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 86
     },
     "topic_hits": {
       "STEM education": 15,
@@ -11606,9 +11610,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:11+00:00",
       "retained_article_count": 100
@@ -11885,10 +11888,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:19+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 87
     },
     "topic_hits": {
       "Higher education": 39,
@@ -12106,10 +12109,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:19+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 88
     },
     "topic_hits": {
       "Teacher education": 42,
@@ -12386,9 +12389,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:12+00:00",
       "retained_article_count": 98
@@ -12915,10 +12917,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:23+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 103
     },
     "topic_hits": {
       "Equity and policy": 4,
@@ -13162,10 +13164,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:23+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 86
     },
     "topic_hits": {
       "Assessment": 9,
@@ -13423,10 +13425,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:22+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 108
     },
     "topic_hits": {
       "Curriculum and pedagogy": 5,
@@ -13624,9 +13626,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 404",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:16+00:00",
       "retained_article_count": 150
@@ -13899,10 +13900,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:26+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "Higher education": 7,
@@ -14377,10 +14378,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:28+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 84
     },
     "topic_hits": {
       "STEM education": 16,
@@ -14931,10 +14932,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:28+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 130
     },
     "topic_hits": {
       "Higher education": 105,
@@ -15125,9 +15126,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:21+00:00",
       "retained_article_count": 93
@@ -15328,10 +15328,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:32+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 83
     },
     "topic_hits": {
       "STEM education": 7
@@ -15910,9 +15910,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-12T11:36:39+00:00",
       "retained_article_count": 614
@@ -16474,10 +16473,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:32+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 85
     },
     "topic_hits": {
       "Higher education": 9,
@@ -16677,10 +16676,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:31+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 93
     },
     "topic_hits": {
       "Curriculum and pedagogy": 17,
@@ -16903,9 +16902,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:25+00:00",
       "retained_article_count": 98
@@ -17096,9 +17094,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:27+00:00",
       "retained_article_count": 106
@@ -17308,10 +17305,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:35+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 98
     },
     "topic_hits": {
       "Generative AI": 10,
@@ -17519,10 +17516,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:36+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 115
     },
     "topic_hits": {
       "Higher education": 60,
@@ -17718,9 +17715,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:29+00:00",
       "retained_article_count": 105
@@ -17915,10 +17911,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:38+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 127
     },
     "topic_hits": {
       "STEM education": 48,
@@ -18196,10 +18192,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:40+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 80
     },
     "topic_hits": {
       "Higher education": 20,
@@ -18627,9 +18623,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:34+00:00",
       "retained_article_count": 105
@@ -18874,10 +18869,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:41+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 89
     },
     "topic_hits": {
       "Assessment": 16,
@@ -19086,9 +19081,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:35+00:00",
       "retained_article_count": 155
@@ -19311,10 +19305,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:43+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 104
     },
     "topic_hits": {
       "Teacher education": 3,
@@ -19512,10 +19506,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:46+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 99
     },
     "topic_hits": {
       "Equity and policy": 51,
@@ -20064,10 +20058,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:44+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 95
     },
     "topic_hits": {
       "Equity and policy": 84,
@@ -20279,9 +20273,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-12T11:36:46+00:00",
       "retained_article_count": 108
@@ -20801,10 +20794,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:46+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 118
     },
     "topic_hits": {
       "Higher education": 53,
@@ -21003,10 +20996,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:49+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 86
     },
     "topic_hits": {
       "STEM education": 17,
@@ -21230,9 +21223,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:44+00:00",
       "retained_article_count": 133
@@ -21443,10 +21435,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:50+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "Higher education": 23,
@@ -21715,10 +21707,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:50+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 96
     },
     "topic_hits": {
       "Higher education": 36,
@@ -21976,9 +21968,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:46+00:00",
       "retained_article_count": 109
@@ -22580,10 +22571,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:53+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 128
     },
     "topic_hits": {
       "STEM education": 11,
@@ -22800,10 +22791,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:58+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "Language learning": 83,
@@ -23033,10 +23024,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:53+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 97
     },
     "topic_hits": {
       "STEM education": 11,
@@ -23580,10 +23571,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:54+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 100
     },
     "topic_hits": {
       "Equity and policy": 13,
@@ -23794,9 +23785,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:49+00:00",
       "retained_article_count": 92
@@ -24263,10 +24253,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:02+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 93
     },
     "topic_hits": {
       "STEM education": 33,
@@ -24470,10 +24460,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:43:59+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 135
     },
     "topic_hits": {
       "Higher education": 184,
@@ -24674,9 +24664,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:53+00:00",
       "retained_article_count": 119
@@ -24881,10 +24870,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:03+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 94
     },
     "topic_hits": {
       "Teacher education": 28,
@@ -25084,10 +25073,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:03+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 129
     },
     "topic_hits": {
       "Assessment": 20,
@@ -25284,10 +25273,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:08+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 93
     },
     "topic_hits": {
       "Equity and policy": 54,
@@ -25849,10 +25838,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:07+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 94
     },
     "topic_hits": {
       "STEM education": 48,
@@ -26062,9 +26051,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:51:58+00:00",
       "retained_article_count": 101
@@ -26299,10 +26287,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:07+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 93
     },
     "topic_hits": {
       "Assessment": 1,
@@ -26516,10 +26504,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:11+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 92
     },
     "topic_hits": {
       "Assessment": 8,
@@ -26714,9 +26702,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:00+00:00",
       "retained_article_count": 91
@@ -26926,10 +26913,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:11+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 102
     },
     "topic_hits": {
       "Language learning": 12,
@@ -27151,10 +27138,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:14+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 92
     },
     "topic_hits": {
       "Higher education": 51,
@@ -27378,10 +27365,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:18+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 81
     },
     "topic_hits": {
       "Equity and policy": 9,
@@ -27582,10 +27569,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:16+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 85
     },
     "topic_hits": {
       "Motivation and wellbeing": 9,
@@ -28126,10 +28113,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:14+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 117
     },
     "topic_hits": {
       "Equity and policy": 55,
@@ -28319,10 +28306,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:22+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 112
     },
     "topic_hits": {
       "STEM education": 12,
@@ -28744,10 +28731,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:24+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 95
     },
     "topic_hits": {
       "Equity and policy": 29,
@@ -28954,10 +28941,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:20+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 85
     },
     "topic_hits": {
       "Higher education": 75,
@@ -29509,10 +29496,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:24+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 101
     },
     "topic_hits": {
       "Equity and policy": 11,
@@ -29713,10 +29700,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:27+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "Assessment": 19,
@@ -29941,10 +29928,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:28+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 91
     },
     "topic_hits": {
       "Higher education": 12,
@@ -30142,9 +30129,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:14+00:00",
       "retained_article_count": 101
@@ -30368,10 +30354,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:27+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 112
     },
     "topic_hits": {
       "Teacher education": 45,
@@ -30592,10 +30578,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:31+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 89
     },
     "topic_hits": {
       "Equity and policy": 10,
@@ -30781,10 +30767,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:31+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 107
     },
     "topic_hits": {
       "STEM education": 5,
@@ -30995,9 +30981,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:16+00:00",
       "retained_article_count": 95
@@ -31545,10 +31530,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:34+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 99
     },
     "topic_hits": {
       "Equity and policy": 9,
@@ -32059,10 +32044,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:35+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 98
     },
     "topic_hits": {
       "STEM education": 20,
@@ -32317,9 +32302,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:18+00:00",
       "retained_article_count": 97
@@ -32519,10 +32503,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:35+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 84
     },
     "topic_hits": {
       "Equity and policy": 2,
@@ -32736,9 +32720,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:22+00:00",
       "retained_article_count": 84
@@ -32944,10 +32927,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:37+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 134
     },
     "topic_hits": {
       "Motivation and wellbeing": 5,
@@ -33156,10 +33139,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:40+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 92
     },
     "topic_hits": {
       "Higher education": 1,
@@ -33343,9 +33326,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:21+00:00",
       "retained_article_count": 86
@@ -33568,10 +33550,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:39+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 97
     },
     "topic_hits": {
       "Curriculum and pedagogy": 43,
@@ -33781,10 +33763,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:42+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 97
     },
     "topic_hits": {
       "Language learning": 96,
@@ -34365,10 +34347,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:45+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 90
     },
     "topic_hits": {
       "STEM education": 20,
@@ -34588,10 +34570,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:42+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 88
     },
     "topic_hits": {
       "Higher education": 50,
@@ -34767,10 +34749,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:47+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 104
     },
     "topic_hits": {
       "Equity and policy": 20,
@@ -35269,10 +35251,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:48+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 109
     },
     "topic_hits": {
       "Higher education": 86,
@@ -35477,9 +35459,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:28+00:00",
       "retained_article_count": 111
@@ -35688,10 +35669,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:49+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 88
     },
     "topic_hits": {
       "STEM education": 2,
@@ -35895,10 +35876,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:51+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 127
     },
     "topic_hits": {
       "Assessment": 44,
@@ -36443,10 +36424,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:52+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 120
     },
     "topic_hits": {
       "STEM education": 5,
@@ -36645,10 +36626,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:51+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 94
     },
     "topic_hits": {
       "Curriculum and pedagogy": 15,
@@ -37207,10 +37188,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:56+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 98
     },
     "topic_hits": {
       "STEM education": 57,
@@ -37416,10 +37397,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:57+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 84
     },
     "topic_hits": {
       "Higher education": 93,
@@ -37661,10 +37642,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:44:55+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 83
     },
     "topic_hits": {
       "Higher education": 71,
@@ -37863,9 +37844,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:33+00:00",
       "retained_article_count": 95
@@ -38417,10 +38397,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:45:00+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 112
     },
     "topic_hits": {
       "STEM education": 45,
@@ -38635,10 +38615,10 @@
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
     "article_refresh": {
-      "status": "updated",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-16T09:45:00+00:00",
-      "retained_article_count": 0
+      "retained_article_count": 97
     },
     "topic_hits": {
       "Language learning": 10,
@@ -38836,9 +38816,8 @@
       }
     ],
     "scope_id": "english-ssci-esci-scopus-v1",
-    "article_api_error": "HTTP 429",
     "article_refresh": {
-      "status": "failed",
+      "status": "not_scheduled",
       "last_attempt_at": "2026-12-16T09:40:06+00:00",
       "last_success_at": "2026-12-14T09:52:35+00:00",
       "retained_article_count": 97
